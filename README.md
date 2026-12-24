@@ -1,0 +1,1 @@
+# Dangi-store-smart--manager
